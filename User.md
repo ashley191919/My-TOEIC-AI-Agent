@@ -65,7 +65,3 @@
 <p align="center">
   <em>「與 AI Agent 攜手，將 2026 年暑假變成最高效的備考時光！」</em>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/github-vsc/index.svg?color=4caf50&label=靜吟的備考檔案訪問量&style=flat-square" alt="訪問量">
-</p>
