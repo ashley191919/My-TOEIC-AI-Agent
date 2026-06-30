@@ -3,13 +3,8 @@
   嗨，我是靜吟 (Ashley)
 </h1>
 
-<p align="center"><h1 align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-  嗨，我是靜吟 (Ashley)
-</h1>
-
 <p align="center">
-  <strong>輔仁大學資訊相關科系大學二年級 | AI Agent 實作自主學習計畫</strong>
+  <strong>輔仁大學醫資學程二年級 | AI Agent 實作自主學習計畫</strong>
 </p>
 
 <p align="center">
@@ -41,7 +36,7 @@
   | 類別 | 描述 |
   | :--- | :--- |
   | **姓名/稱呼** | 靜吟 |
-  | **身份** | 大學二年級資訊相關科系學生 |
+  | **身份** | 大學二年級學生 |
   | **衝刺時程** | 黃金 6 週高效綠色證書衝刺計畫 (7/1 - 8/16) |
   | **目前弱點** | <ul><li>商務英文字彙量不足</li><li>文法基礎需系統化複習</li><li>多益閱讀 Part 7 長篇閱讀時間不足</li></ul> |
 </details>
