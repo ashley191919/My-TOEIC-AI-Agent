@@ -1,15 +1,15 @@
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-  嗨，我是靜吟 (Ashle)
+  嗨，我是靜吟 (Ashley)
 </h1>
 
 <p align="center"><h1 align="center">
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-  嗨，我是靜吟 (Ashle)
+  嗨，我是靜吟 (Ashley)
 </h1>
 
 <p align="center">
-  <strong>國立輔仁大學資訊相關科系大學二年級 | AI Agent 實作自主學習計畫</strong>
+  <strong>輔仁大學資訊相關科系大學二年級 | AI Agent 實作自主學習計畫</strong>
 </p>
 
 <p align="center">
